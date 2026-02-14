@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalTalk | オンライン英会話 - 世界とつながる英語力</title>
+    <meta name="description" content="GlobalTalkは、ネイティブ講師とマンツーマンで学べるオンライン英会話スクールです。初心者から上級者まで、あなたのレベルに合わせたレッスンを提供します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌐</span>
+                <span class="logo-text">Global<span class="logo-accent">Talk</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">特徴</a></li>
+                <li><a href="#how-it-works">学習の流れ</a></li>
+                <li><a href="#teachers">講師紹介</a></li>
+                <li><a href="#pricing">料金プラン</a></li>
+                <li><a href="#testimonials">受講者の声</a></li>
+                <li><a href="#faq">よくある質問</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-outline btn-sm">ログイン</a>
+                <a href="#pricing" class="btn btn-primary btn-sm">無料体験</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="メニュー">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    受講者満足度 98.7%
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    世界と<span class="gradient-text">つながる</span><br>
+                    英語力を、ここから。
+                </h1>
+                <p class="hero-description animate-fade-up delay-2">
+                    ネイティブ講師とのマンツーマンレッスンで、<br class="hide-mobile">
+                    あなたの英語が変わる。初回レッスン<strong>無料</strong>。
+                </p>
+                <div class="hero-cta animate-fade-up delay-3">
+                    <a href="#pricing" class="btn btn-primary btn-lg">
+                        <span>無料体験レッスンを予約</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-ghost btn-lg">詳しく見る</a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat">
+                        <span class="stat-number" data-target="50000">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">累計受講者数</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="200">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">ネイティブ講師</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">継続率</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-up delay-2">
+                <div class="hero-card">
+                    <div class="video-call-ui">
+                        <div class="video-call-header">
+                            <div class="call-status">
+                                <span class="call-dot"></span>
+                                レッスン中
+                            </div>
+                            <span class="call-time">24:35</span>
+                        </div>
+                        <div class="video-call-grid">
+                            <div class="video-participant teacher">
+                                <div class="participant-avatar teacher-avatar">
+                                    <span>👩‍🏫</span>
+                                </div>
+                                <div class="participant-name">Sarah T.</div>
+                                <div class="participant-flag">🇺🇸</div>
+                            </div>
+                            <div class="video-participant student">
+                                <div class="participant-avatar student-avatar">
+                                    <span>👨‍💻</span>
+                                </div>
+                                <div class="participant-name">あなた</div>
+                                <div class="participant-flag">🇯🇵</div>
+                            </div>
+                        </div>
+                        <div class="video-call-footer">
+                            <button class="call-btn mic-btn" aria-label="マイク">🎤</button>
+                            <button class="call-btn cam-btn" aria-label="カメラ">📹</button>
+                            <button class="call-btn chat-btn" aria-label="チャット">💬</button>
+                            <button class="call-btn end-btn" aria-label="終了">📕</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <span class="floating-emoji">🎯</span>
+                    <span>TOEIC 200点UP!</span>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="floating-emoji">⭐</span>
+                    <span>レッスン満足度 5.0</span>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="floating-emoji">🔥</span>
+                    <span>連続30日達成</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why GlobalTalk?</span>
+                <h2 class="section-title">選ばれる<span class="gradient-text">6つの理由</span></h2>
+                <p class="section-subtitle">GlobalTalkが多くの学習者に支持される理由をご紹介します。</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">👨‍🏫</div>
+                    </div>
+                    <h3>厳選されたネイティブ講師</h3>
+                    <p>TESOL/TEFL資格を持つ、教育経験豊富なネイティブ講師のみ採用。合格率わずか3%の厳しい選考を通過したプロフェッショナルが指導します。</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">🕐</div>
+                    </div>
+                    <h3>24時間365日レッスン可能</h3>
+                    <p>早朝5時から深夜2時まで、お好きな時間にレッスンを予約可能。忙しいビジネスパーソンも、自分のペースで学習を続けられます。</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">📊</div>
+                    </div>
+                    <h3>AI学習分析</h3>
+                    <p>独自のAIが発音・語彙・文法を分析し、あなた専用の学習プランを自動生成。弱点を効率的に克服し、最短で目標に到達できます。</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">🎯</div>
+                    </div>
+                    <h3>目的別カリキュラム</h3>
+                    <p>ビジネス英語、TOEIC対策、日常会話、旅行英語など、あなたの目的に合わせた専門カリキュラムを40種類以上ご用意しています。</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">💰</div>
+                    </div>
+                    <h3>業界最安値クラスの料金</h3>
+                    <p>1レッスン400円～という圧倒的なコストパフォーマンス。高品質なマンツーマンレッスンを、無理なく続けられる価格でご提供します。</p>
+                </div>
+                <div class="feature-card" data-aos>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">📱</div>
+                    </div>
+                    <h3>専用アプリで簡単受講</h3>
+                    <p>スマホ・タブレット・PCからワンタップで受講開始。予約管理、教材閲覧、復習機能もすべてアプリ内で完結します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">かんたん<span class="gradient-text">3ステップ</span></h2>
+                <p class="section-subtitle">今日から英語学習をスタートしましょう。</p>
+            </div>
+            <div class="steps-container">
+                <div class="step" data-aos>
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>無料会員登録</h3>
+                        <p>メールアドレスまたはSNSアカウントで30秒で登録完了。クレジットカードの登録は不要です。</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-icon-large">✨</div>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40">
+                        <path d="M20 5v30m0 0l-8-8m8 8l8-8" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" opacity="0.3" />
+                    </svg>
+                </div>
+                <div class="step" data-aos>
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>レベル診断 & 講師選択</h3>
+                        <p>AIが5分であなたのレベルを判定。相性の良い講師をマッチングし、最適なカリキュラムをご提案します。</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-icon-large">🎓</div>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40">
+                        <path d="M20 5v30m0 0l-8-8m8 8l8-8" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" opacity="0.3" />
+                    </svg>
+                </div>
+                <div class="step" data-aos>
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>レッスンスタート！</h3>
+                        <p>好きな時間に予約して、ネイティブ講師とのマンツーマンレッスンを開始。初回レッスンは完全無料です。</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-icon-large">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers" id="teachers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Teachers</span>
+                <h2 class="section-title">人気<span class="gradient-text">講師紹介</span></h2>
+                <p class="section-subtitle">厳選された経験豊富なネイティブ講師陣をご紹介します。</p>
+            </div>
+            <div class="teachers-grid">
+                <div class="teacher-card" data-aos>
+                    <div class="teacher-image">
+                        <div class="teacher-avatar-placeholder"
+                            style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <span>ST</span>
+                        </div>
+                        <div class="teacher-flag">🇺🇸</div>
+                        <div class="teacher-online">
+                            <span class="online-dot"></span>
+                            オンライン
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Sarah Thompson</h3>
+                        <p class="teacher-specialty">ビジネス英語 / TOEIC対策</p>
+                        <div class="teacher-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-number">4.97</span>
+                            <span class="lesson-count">(2,340レッスン)</span>
+                        </div>
+                        <p class="teacher-bio">ハーバード大学卒。元Google社員。10年以上の英語教育経験を持ち、ビジネス英語とTOEIC対策を得意としています。</p>
+                        <div class="teacher-tags">
+                            <span class="tag">初心者OK</span>
+                            <span class="tag">ビジネス</span>
+                            <span class="tag">TOEIC</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="teacher-card" data-aos>
+                    <div class="teacher-image">
+                        <div class="teacher-avatar-placeholder"
+                            style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            <span>JC</span>
+                        </div>
+                        <div class="teacher-flag">🇬🇧</div>
+                        <div class="teacher-online">
+                            <span class="online-dot"></span>
+                            オンライン
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>James Carter</h3>
+                        <p class="teacher-specialty">日常会話 / 発音矯正</p>
+                        <div class="teacher-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-number">4.95</span>
+                            <span class="lesson-count">(1,870レッスン)</span>
+                        </div>
+                        <p class="teacher-bio">オックスフォード大学TESOL修士。イギリス英語の美しい発音で、楽しくナチュラルな会話力を身につけましょう。</p>
+                        <div class="teacher-tags">
+                            <span class="tag">初心者OK</span>
+                            <span class="tag">発音</span>
+                            <span class="tag">日常会話</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="teacher-card" data-aos>
+                    <div class="teacher-image">
+                        <div class="teacher-avatar-placeholder"
+                            style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            <span>EM</span>
+                        </div>
+                        <div class="teacher-flag">🇨🇦</div>
+                        <div class="teacher-online">
+                            <span class="online-dot"></span>
+                            オンライン
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Emily Martinez</h3>
+                        <p class="teacher-specialty">キッズ英語 / 試験対策</p>
+                        <div class="teacher-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-number">4.98</span>
+                            <span class="lesson-count">(3,120レッスン)</span>
+                        </div>
+                        <p class="teacher-bio">児童英語教育のスペシャリスト。元小学校教師の経験を活かし、お子様の英語力を楽しく伸ばします。大人の方の英検対策も◎</p>
+                        <div class="teacher-tags">
+                            <span class="tag">キッズ</span>
+                            <span class="tag">英検</span>
+                            <span class="tag">IELTS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="teachers-cta">
+                <a href="#" class="btn btn-outline btn-lg">すべての講師を見る（200名以上）</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing Plans</span>
+                <h2 class="section-title">シンプルな<span class="gradient-text">料金プラン</span></h2>
+                <p class="section-subtitle">すべてのプランに初回無料体験レッスンが含まれています。</p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label active" id="monthlyLabel">月額払い</span>
+                <button class="toggle-switch" id="pricingToggle" aria-label="年額払いに切り替え">
+                    <span class="toggle-knob"></span>
+                </button>
+                <span class="toggle-label" id="yearlyLabel">年額払い<span class="save-badge">2ヶ月無料</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos>
+                    <div class="pricing-header">
+                        <h3>ライト</h3>
+                        <p class="pricing-desc">まずは気軽に始めたい方に</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">¥</span>
+                        <span class="price-amount monthly-price">4,980</span>
+                        <span class="price-amount yearly-price" style="display:none">3,980</span>
+                        <span class="price-period">/月</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span>月8回レッスン（週2回）</li>
+                        <li><span class="check">✓</span>1レッスン25分</li>
+                        <li><span class="check">✓</span>レベル診断テスト</li>
+                        <li><span class="check">✓</span>オリジナル教材</li>
+                        <li class="disabled"><span class="check">−</span>AI学習分析</li>
+                        <li class="disabled"><span class="check">−</span>専任カウンセラー</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">無料体験を始める</a>
+                </div>
+                <div class="pricing-card popular" data-aos>
+                    <div class="popular-badge">🔥 一番人気</div>
+                    <div class="pricing-header">
+                        <h3>スタンダード</h3>
+                        <p class="pricing-desc">しっかり上達したい方におすすめ</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">¥</span>
+                        <span class="price-amount monthly-price">9,800</span>
+                        <span class="price-amount yearly-price" style="display:none">7,800</span>
+                        <span class="price-period">/月</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span>毎日1レッスン（月30回）</li>
+                        <li><span class="check">✓</span>1レッスン25分</li>
+                        <li><span class="check">✓</span>レベル診断テスト</li>
+                        <li><span class="check">✓</span>オリジナル教材</li>
+                        <li><span class="check">✓</span>AI学習分析</li>
+                        <li class="disabled"><span class="check">−</span>専任カウンセラー</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">無料体験を始める</a>
+                </div>
+                <div class="pricing-card" data-aos>
+                    <div class="pricing-header">
+                        <h3>プレミアム</h3>
+                        <p class="pricing-desc">最短で結果を出したい方に</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">¥</span>
+                        <span class="price-amount monthly-price">19,800</span>
+                        <span class="price-amount yearly-price" style="display:none">16,500</span>
+                        <span class="price-period">/月</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span>1日3レッスンまで（回数無制限）</li>
+                        <li><span class="check">✓</span>1レッスン25分 or 50分</li>
+                        <li><span class="check">✓</span>レベル診断テスト</li>
+                        <li><span class="check">✓</span>オリジナル教材 + 専門教材</li>
+                        <li><span class="check">✓</span>AI学習分析（詳細レポート）</li>
+                        <li><span class="check">✓</span>専任カウンセラー</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">無料体験を始める</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">受講者の<span class="gradient-text">リアルな声</span></h2>
+                <p class="section-subtitle">GlobalTalkで英語力を伸ばした受講者様の声をご紹介します。</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "3ヶ月でTOEICスコアが650点から850点に上がりました！Sarah先生のビジネス英語レッスンが最高です。毎日のレッスンが楽しくて、英語学習が習慣になりました。"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <span>田</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">田中 裕介 さん</span>
+                            <span class="author-detail">30代・IT企業勤務 | 受講歴6ヶ月</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"子どもが英語を大好きになりました。Emily先生は本当に素敵な先生で、ゲームや歌を交えたレッスンに毎回大喜び。英検3級にも合格できました！"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            <span>佐</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">佐藤 美穂 さん</span>
+                            <span class="author-detail">40代・主婦 | お子様(8歳)が受講中</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "海外出張で自信を持って英語でプレゼンできるようになりました。以前は読み書きはできても会話が苦手でしたが、毎日25分のレッスンで劇的に変わりました。"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            <span>鈴</span>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">鈴木 健一 さん</span>
+                            <span class="author-detail">40代・商社勤務 | 受講歴1年</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">よくある<span class="gradient-text">ご質問</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>英語が全くの初心者でも大丈夫ですか？</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>はい、もちろん大丈夫です！受講者の約40%が初心者からスタートしています。日本語が話せる講師も在籍しており、初回レベル診断で最適なカリキュラムをご提案しますので、安心してスタートできます。
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>レッスンのキャンセルはできますか？</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>レッスン開始の30分前まで無料でキャンセル・振替が可能です。急な予定変更にも柔軟に対応できますので、お忙しい方でも安心です。</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>必要な機材はありますか？</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>スマートフォン、タブレット、またはPCがあればOKです。専用アプリをダウンロードするだけで、特別な機材は必要ありません。イヤホンやヘッドセットがあるとより快適にレッスンを受けられます。
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>途中でプランの変更はできますか？</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>はい、いつでもプランの変更が可能です。アップグレードは即時反映、ダウングレードは次回更新日から適用されます。解約金や違約金は一切かかりません。</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>無料体験レッスンの内容を教えてください。</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>無料体験では、25分間のマンツーマンレッスンを2回受講できます。レベル診断、カリキュラム提案、実際のレッスンを体験でき、クレジットカードの登録も不要です。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-bg-shapes">
+                    <div class="cta-shape cta-shape-1"></div>
+                    <div class="cta-shape cta-shape-2"></div>
+                </div>
+                <div class="cta-content">
+                    <h2>今すぐ、英語の世界へ<br>飛び込もう。</h2>
+                    <p>初回レッスン無料・クレジットカード不要<br>30秒で登録完了</p>
+                    <a href="#" class="btn btn-white btn-lg">
+                        <span>無料体験レッスンを予約する</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🌐</span>
+                        <span class="logo-text">Global<span class="logo-accent">Talk</span></span>
+                    </a>
+                    <p>世界とつながる英語力を、ここから。<br>ネイティブ講師とのマンツーマンオンライン英会話。</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter" class="social-link">𝕏</a>
+                        <a href="#" aria-label="Instagram" class="social-link">📷</a>
+                        <a href="#" aria-label="YouTube" class="social-link">▶</a>
+                        <a href="#" aria-label="LINE" class="social-link">💬</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>サービス</h4>
+                    <ul>
+                        <li><a href="#">コース一覧</a></li>
+                        <li><a href="#">講師一覧</a></li>
+                        <li><a href="#">料金プラン</a></li>
+                        <li><a href="#">法人プラン</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="#">ヘルプセンター</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                        <li><a href="#">利用規約</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>会社情報</h4>
+                    <ul>
+                        <li><a href="#">会社概要</a></li>
+                        <li><a href="#">採用情報</a></li>
+                        <li><a href="#">ブログ</a></li>
+                        <li><a href="#">メディア掲載</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GlobalTalk Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
