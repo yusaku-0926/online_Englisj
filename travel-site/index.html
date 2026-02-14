@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Japan | 日本の魅力を発見しよう</title>
+    <meta name="description" content="日本の美しい風景、文化、食事、都市を探索しよう。公式旅行ガイド。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Sans+JP:wght@300;400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-visit">Visit</span><span class="logo-japan">Japan</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#destinations">人気スポット</a></li>
+                <li><a href="#culture">日本文化</a></li>
+                <li><a href="#cities">都市ガイド</a></li>
+                <li><a href="#ideas">旅のアイデア</a></li>
+                <li><a href="#tips">旅行ガイド</a></li>
+                <li><a href="#" class="nav-cta">旅を計画する</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="メニュー">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1920&q=80" alt="富士山と桜"
+                class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">MAKE LIFE AN ADVENTURE</p>
+            <h1 class="hero-title">日本を、旅しよう。</h1>
+            <p class="hero-sub">息をのむ絶景、豊かな文化、世界に誇る美食。<br>あなただけの日本を見つけてください。</p>
+            <div class="hero-btns">
+                <a href="#destinations" class="btn-primary">旅を始める</a>
+                <a href="#ideas" class="btn-outline">旅のアイデア</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ===== DESTINATIONS CAROUSEL ===== -->
+    <section id="destinations" class="section">
+        <div class="section-header">
+            <span class="section-eyebrow">TRAVEL NOW</span>
+            <h2>人気スポット</h2>
+            <p>一度は訪れたい、日本の絶景スポット</p>
+        </div>
+        <div class="carousel-wrapper">
+            <button class="carousel-arrow carousel-prev" data-carousel="dest-carousel" aria-label="前へ">‹</button>
+            <div class="carousel" id="dest-carousel">
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&h=400&q=80"
+                            alt="京都 伏見稲荷" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">京都</span>
+                        <h3>伏見稲荷大社</h3>
+                        <p>千本鳥居で知られる、京都を代表する神社</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=600&h=400&q=80"
+                            alt="東京タワー" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">東京</span>
+                        <h3>東京タワー</h3>
+                        <p>東京のシンボル、夜景の美しさは圧巻</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1480796927426-f609979314bd?w=600&h=400&q=80"
+                            alt="渋谷スクランブル交差点" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">東京</span>
+                        <h3>渋谷スクランブル交差点</h3>
+                        <p>世界最大の交差点、東京のエネルギーを体感</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&h=400&q=80" alt="宮島"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">広島</span>
+                        <h3>厳島神社</h3>
+                        <p>海に浮かぶ大鳥居、世界遺産の神秘</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=600&h=400&q=80"
+                            alt="富士山" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">山梨</span>
+                        <h3>富士山</h3>
+                        <p>日本の象徴、四季折々の美しさ</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&h=400&q=80"
+                            alt="大阪道頓堀" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">大阪</span>
+                        <h3>道頓堀</h3>
+                        <p>食い倒れの街、ネオンが輝くグルメ天国</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-destination fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&h=400&q=80"
+                            alt="竹林の小径" loading="lazy"></div>
+                    <div class="card-body">
+                        <span class="card-region">京都</span>
+                        <h3>嵐山竹林</h3>
+                        <p>幻想的な竹林の小径を散策</p>
+                    </div>
+                </a>
+            </div>
+            <button class="carousel-arrow carousel-next" data-carousel="dest-carousel" aria-label="次へ">›</button>
+        </div>
+    </section>
+
+    <!-- ===== FEATURE BANNER ===== -->
+    <section class="feature-banner fade-in">
+        <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1920&q=80" alt="桜と富士山" loading="lazy">
+        <div class="feature-overlay"></div>
+        <div class="feature-content">
+            <span class="feature-eyebrow">SPRING 2026</span>
+            <h2>桜の季節、日本を巡る旅</h2>
+            <p>3月下旬から4月上旬、日本全国が桜色に染まります。</p>
+            <a href="#" class="btn-primary">桜スポットを見る</a>
+        </div>
+    </section>
+
+    <!-- ===== CULTURE ===== -->
+    <section id="culture" class="section">
+        <div class="section-header">
+            <span class="section-eyebrow">DISCOVER</span>
+            <h2>日本文化を体験</h2>
+            <p>千年の歴史が息づく、日本の伝統と革新</p>
+        </div>
+        <div class="culture-grid">
+            <a href="#" class="culture-card culture-card-large fade-in">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=800&q=80" alt="日本の寺院"
+                    loading="lazy">
+                <div class="culture-card-overlay"></div>
+                <div class="culture-card-content">
+                    <span class="culture-tag">神社仏閣</span>
+                    <h3>神社とお寺</h3>
+                    <p>静寂に包まれた聖なる空間を訪ねて</p>
+                </div>
+            </a>
+            <a href="#" class="culture-card fade-in">
+                <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=600&q=80" alt="着物" loading="lazy">
+                <div class="culture-card-overlay"></div>
+                <div class="culture-card-content">
+                    <span class="culture-tag">伝統文化</span>
+                    <h3>着物体験</h3>
+                    <p>日本の美を纏う</p>
+                </div>
+            </a>
+            <a href="#" class="culture-card fade-in">
+                <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=600&q=80" alt="日本庭園"
+                    loading="lazy">
+                <div class="culture-card-overlay"></div>
+                <div class="culture-card-content">
+                    <span class="culture-tag">庭園</span>
+                    <h3>日本庭園</h3>
+                    <p>自然美の極致</p>
+                </div>
+            </a>
+            <a href="#" class="culture-card fade-in">
+                <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80" alt="茶道" loading="lazy">
+                <div class="culture-card-overlay"></div>
+                <div class="culture-card-content">
+                    <span class="culture-tag">茶道</span>
+                    <h3>茶の湯</h3>
+                    <p>一期一会のおもてなし</p>
+                </div>
+            </a>
+            <a href="#" class="culture-card fade-in">
+                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80" alt="祭り" loading="lazy">
+                <div class="culture-card-overlay"></div>
+                <div class="culture-card-content">
+                    <span class="culture-tag">祭り</span>
+                    <h3>日本の祭り</h3>
+                    <p>伝統が躍動する</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== CITIES ===== -->
+    <section id="cities" class="section section-dark">
+        <div class="section-header">
+            <span class="section-eyebrow">URBAN ADVENTURES</span>
+            <h2>都市を探索</h2>
+            <p>伝統と最先端が共存する日本の都市</p>
+        </div>
+        <div class="carousel-wrapper">
+            <button class="carousel-arrow carousel-prev" data-carousel="city-carousel" aria-label="前へ">‹</button>
+            <div class="carousel" id="city-carousel">
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&h=500&q=80" alt="東京"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>東京</h3>
+                        <p>世界最大の都市、無限の発見</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&h=500&q=80" alt="京都"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>京都</h3>
+                        <p>千年の都、日本の心</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1590559899731-a382839e5549?w=600&h=500&q=80" alt="大阪"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>大阪</h3>
+                        <p>天下の台所、食の都</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1576623684313-8a1748f76463?w=600&h=500&q=80"
+                            alt="北海道" loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>北海道</h3>
+                        <p>大自然の宝庫、四季の楽園</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&h=500&q=80" alt="広島"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>広島</h3>
+                        <p>平和の祈り、世界遺産の島</p>
+                    </div>
+                </a>
+                <a href="#" class="card card-city fade-in">
+                    <div class="card-img"><img
+                            src="https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?w=600&h=500&q=80" alt="沖縄"
+                            loading="lazy"></div>
+                    <div class="card-body">
+                        <h3>沖縄</h3>
+                        <p>美しい海と独自の文化</p>
+                    </div>
+                </a>
+            </div>
+            <button class="carousel-arrow carousel-next" data-carousel="city-carousel" aria-label="次へ">›</button>
+        </div>
+    </section>
+
+    <!-- ===== TRAVEL IDEAS ===== -->
+    <section id="ideas" class="section">
+        <div class="section-header">
+            <span class="section-eyebrow">INSPIRATION</span>
+            <h2>旅のアイデア</h2>
+            <p>ユニークな日本体験を見つけよう</p>
+        </div>
+        <div class="ideas-grid">
+            <a href="#" class="idea-card fade-in">
+                <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=800&q=80" alt="温泉旅館"
+                    loading="lazy">
+                <div class="idea-overlay"></div>
+                <div class="idea-content">
+                    <span class="idea-tag">宿泊</span>
+                    <h3>極上の温泉旅館</h3>
+                    <p>日本の伝統的なおもてなしと癒しの空間。露天風呂から望む絶景を堪能しよう。</p>
+                    <span class="idea-link">もっと見る →</span>
+                </div>
+            </a>
+            <a href="#" class="idea-card fade-in">
+                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="ローカル体験"
+                    loading="lazy">
+                <div class="idea-overlay"></div>
+                <div class="idea-content">
+                    <span class="idea-tag">体験</span>
+                    <h3>ローカル体験ツアー</h3>
+                    <p>地元の人と繋がる旅。農家民泊、漁師体験、伝統工芸ワークショップ。</p>
+                    <span class="idea-link">もっと見る →</span>
+                </div>
+            </a>
+            <a href="#" class="idea-card fade-in">
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80" alt="美食の旅"
+                    loading="lazy">
+                <div class="idea-overlay"></div>
+                <div class="idea-content">
+                    <span class="idea-tag">グルメ</span>
+                    <h3>美食の旅</h3>
+                    <p>ミシュラン星付きレストランから屋台まで。日本の食を巡る冒険。</p>
+                    <span class="idea-link">もっと見る →</span>
+                </div>
+            </a>
+            <a href="#" class="idea-card fade-in">
+                <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=800&q=80" alt="自然体験"
+                    loading="lazy">
+                <div class="idea-overlay"></div>
+                <div class="idea-content">
+                    <span class="idea-tag">自然</span>
+                    <h3>絶景ハイキング</h3>
+                    <p>アルプスから屋久島まで。日本の大自然を歩く旅。</p>
+                    <span class="idea-link">もっと見る →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOD SECTION ===== -->
+    <section class="food-section fade-in">
+        <div class="food-inner">
+            <div class="food-text">
+                <span class="section-eyebrow">JAPAN FOR FOODIES</span>
+                <h2>世界が認めた<br>日本の食</h2>
+                <p>寿司、ラーメン、懐石料理、和菓子…。日本は世界最多のミシュラン星を持つ美食大国。街角の居酒屋から高級料亭まで、忘れられない味に出会えます。</p>
+                <a href="#" class="btn-dark">グルメガイドを見る</a>
+            </div>
+            <div class="food-images">
+                <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&q=80" alt="寿司"
+                    class="food-img food-img-1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500&q=80" alt="ラーメン"
+                    class="food-img food-img-2" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRAVEL TIPS ===== -->
+    <section id="tips" class="section">
+        <div class="section-header">
+            <span class="section-eyebrow">PLAN YOUR TRIP</span>
+            <h2>旅行ガイド</h2>
+            <p>日本旅行をもっと楽しむためのヒント</p>
+        </div>
+        <div class="tips-grid">
+            <div class="tip-card fade-in">
+                <div class="tip-icon">🚅</div>
+                <h3>交通手段</h3>
+                <p>新幹線、JRパス、地下鉄…。日本国内の移動方法を完全ガイド。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+            <div class="tip-card fade-in">
+                <div class="tip-icon">🗾</div>
+                <h3>ベストシーズン</h3>
+                <p>春の桜、夏の花火、秋の紅葉、冬の雪景色。季節ごとの魅力を紹介。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+            <div class="tip-card fade-in">
+                <div class="tip-icon">🏯</div>
+                <h3>マナーとエチケット</h3>
+                <p>日本の文化を尊重するために。知っておきたいマナーとコツ。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+            <div class="tip-card fade-in">
+                <div class="tip-icon">💴</div>
+                <h3>予算と費用</h3>
+                <p>交通費、宿泊費、食費の目安。賢く旅する節約テクニック。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+            <div class="tip-card fade-in">
+                <div class="tip-icon">📱</div>
+                <h3>通信・Wi-Fi</h3>
+                <p>SIMカード、ポケットWi-Fi、無料Wi-Fiスポットの情報。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+            <div class="tip-card fade-in">
+                <div class="tip-icon">🗣️</div>
+                <h3>便利な日本語</h3>
+                <p>旅行で使える基本フレーズ。挨拶からレストランでの注文まで。</p>
+                <a href="#" class="tip-link">詳しく見る →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter-section">
+        <div class="newsletter-inner fade-in">
+            <h2>日本の最新情報をお届け</h2>
+            <p>季節のイベント、お得な旅行情報、おすすめスポットをメールでお届けします。</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="メールアドレスを入力" required>
+                <button type="submit" class="btn-primary">登録する</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <a href="#" class="footer-logo">
+                    <span class="logo-visit">Visit</span><span class="logo-japan">Japan</span>
+                </a>
+                <p class="footer-desc">日本政府観光局公式サイト。<br>日本の魅力を世界に発信します。</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                    <a href="#" aria-label="X">✖️</a>
+                    <a href="#" aria-label="Facebook">📘</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>行き先</h4>
+                <a href="#">東京</a>
+                <a href="#">京都</a>
+                <a href="#">大阪</a>
+                <a href="#">北海道</a>
+                <a href="#">沖縄</a>
+                <a href="#">広島</a>
+            </div>
+            <div class="footer-col">
+                <h4>旅行情報</h4>
+                <a href="#">交通手段</a>
+                <a href="#">宿泊</a>
+                <a href="#">グルメ</a>
+                <a href="#">イベント</a>
+                <a href="#">マナー</a>
+            </div>
+            <div class="footer-col">
+                <h4>サポート</h4>
+                <a href="#">よくある質問</a>
+                <a href="#">お問い合わせ</a>
+                <a href="#">プライバシーポリシー</a>
+                <a href="#">利用規約</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Visit Japan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
