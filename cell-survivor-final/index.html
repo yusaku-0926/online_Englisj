@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>セルサバイバー Final</title>
+    <meta name="description" content="セルサバイバーFinal - ローグライク・オートシューターサバイバーゲーム">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+        <div id="hud-top">
+            <div id="hp-container">
+                <div id="hp-label">HP</div>
+                <div id="hp-bar-bg">
+                    <div id="hp-bar"></div>
+                </div>
+            </div>
+            <div id="xp-container">
+                <div id="xp-label">LV <span id="level-display">1</span></div>
+                <div id="xp-bar-bg">
+                    <div id="xp-bar"></div>
+                </div>
+            </div>
+        </div>
+        <div id="hud-bottom">
+            <div id="timer">00:00</div>
+            <div id="kill-count">撃破: 0</div>
+        </div>
+        <div id="weapon-icons"></div>
+    </div>
+
+    <!-- Title Screen -->
+    <div id="title-screen">
+        <div class="title-bg-cells"></div>
+        <div class="title-content">
+            <h1 class="title-text">
+                <span class="title-cell">CELL</span>
+                <span class="title-survivor">SURVIVOR</span>
+                <span class="title-final">FINAL</span>
+            </h1>
+            <p class="title-sub">ローグライク・オートシューターサバイバー</p>
+            <button id="start-btn" class="glow-btn">▶ GAME START</button>
+            <div class="controls-info">
+                <p>🎮 WASD / 矢印キー で移動</p>
+                <p>⚔️ 攻撃は自動！生き残れ！</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Level Up Screen -->
+    <div id="levelup-screen" class="hidden">
+        <div class="levelup-overlay"></div>
+        <div class="levelup-content">
+            <h2 class="levelup-title">⬆ LEVEL UP!</h2>
+            <p class="levelup-sub">アップグレードを選択:</p>
+            <div id="upgrade-choices"></div>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="hidden">
+        <div class="gameover-overlay"></div>
+        <div class="gameover-content">
+            <h2 class="gameover-title">GAME OVER</h2>
+            <div class="gameover-stats">
+                <div class="stat-row"><span>🕐 生存時間</span><span id="go-time">00:00</span></div>
+                <div class="stat-row"><span>💀 撃破数</span><span id="go-kills">0</span></div>
+                <div class="stat-row"><span>⭐ レベル</span><span id="go-level">1</span></div>
+            </div>
+            <button id="retry-btn" class="glow-btn">🔄 RETRY</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
